@@ -20,7 +20,7 @@ export function mondayOf(date) {
   return d;
 }
 
-export function isWeekday(date) { const day = new Date(date).getUTCDay(); return day >= 1 && day <= 5; }
+export function isWeekday(date) { const day = new Date(date).getUTCDay(); return day >= 1 && day <= 6; }
 export function addDays(date, count) { return new Date(new Date(date).getTime() + count * DAY_MS); }
 
 export function indices(periodStart, activityDate) {
@@ -34,7 +34,7 @@ export function indices(periodStart, activityDate) {
   return { weekStart, weekIndex, monthIndex };
 }
 
-export function reportRange(weekStart) { return { gte: mondayOf(weekStart), lte: addDays(mondayOf(weekStart), 4) }; }
+export function reportRange(weekStart) { return { gte: mondayOf(weekStart), lte: addDays(mondayOf(weekStart), 5) }; }
 
 export function formatDateId(date) {
   return new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));

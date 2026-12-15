@@ -3,7 +3,7 @@ import { indices, isWeekday, parseDateOnly } from '../lib/dates.js';
 
 export async function validateActivityWrite(client, placement, input, ignoreId) {
   const activityDate = parseDateOnly(input.activityDate);
-  if (!isWeekday(activityDate)) throw appError(422, 'Kegiatan hanya dapat dicatat pada Senin–Jumat.');
+  if (!isWeekday(activityDate)) throw appError(422, 'Kegiatan hanya dapat dicatat pada Senin–Sabtu.');
   if (activityDate < placement.startDate || activityDate > placement.endDate) {
     throw appError(422, 'Tanggal kegiatan berada di luar periode PKL.');
   }

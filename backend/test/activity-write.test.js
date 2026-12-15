@@ -43,3 +43,12 @@ test('tanggal duplikat ditolak di dalam boundary validasi write', async () => {
     error => error.status === 409 && error.code === 'DUPLICATE_ACTIVITY_DATE'
   );
 });
+
+test('kegiatan Sabtu diterima dan Minggu ditolak', async () => {
+  const saturday = await validateActivityWrite(clientWithStatus('DRAFT'), placement, { ...input, activityDate: '2026-09-05' });
+  assert.equal(saturday.toISOString(), '2026-09-05T00:00:00.000Z');
+  await assert.rejects(
+    validateActivityWrite(clientWithStatus('DRAFT'), placement, { ...input, activityDate: '2026-09-06' }),
+    error => error.status === 422
+  );
+});

@@ -71,7 +71,7 @@ yang sudah ada secara tidak sengaja.
 
 ## Alur utama
 
-1. Magang melengkapi penempatan, mencatat kegiatan Senin–Jumat, lalu mengajukan laporan.
+1. Magang melengkapi penempatan, mencatat kegiatan Senin–Sabtu, lalu mengajukan laporan.
 2. Mentor menggambar dan menyimpan spesimen tanda tangan privat.
 3. Mentor memilih satu atau beberapa laporan `SUBMITTED` dan menandatanganinya secara atomik.
 4. Laporan `SIGNED` dapat diekspor per minggu atau seluruh periode. Minggu dan tanggal kosong tidak dicetak.

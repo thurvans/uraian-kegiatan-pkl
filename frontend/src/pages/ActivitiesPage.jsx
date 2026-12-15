@@ -374,7 +374,7 @@ export default function ActivitiesPage() {
               onChange={(value) => setForm({ ...form, activityDate: value })}
             />
             <span className="hint">
-              Format dd/mm/yyyy · hanya Senin–Jumat dalam periode PKL.
+              Format dd/mm/yyyy · hanya Senin–Sabtu dalam periode PKL.
             </span>
           </label>
           <fieldset>
